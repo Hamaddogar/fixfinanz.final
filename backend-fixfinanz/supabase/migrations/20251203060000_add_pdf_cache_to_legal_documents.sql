@@ -1,0 +1,6 @@
+BEGIN;
+
+ALTER TABLE legal_documents
+  ADD COLUMN IF NOT EXISTS pdf_cache TEXT;
+
+COMMIT;

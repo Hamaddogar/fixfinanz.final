@@ -1,0 +1,7 @@
+export enum EmploymentStatus {
+  FULL_TIME = 'FULL_TIME',
+  PART_TIME = 'PART_TIME',
+  SELF_EMPLOYED = 'SELF_EMPLOYED',
+  UNEMPLOYED = 'UNEMPLOYED',
+  PENSIONER = 'PENSIONER',
+}

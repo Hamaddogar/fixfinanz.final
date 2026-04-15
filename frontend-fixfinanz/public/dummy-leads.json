@@ -1,0 +1,1722 @@
+[
+  {
+    "firstName": "John",
+    "lastName": "Doe",
+    "company": "Acme Corp",
+    "email": "john.doe@example.com",
+    "mobilePhone": "123-456-7890",
+    "officePhone": "098-765-4321",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "company": "Tech Solutions Inc",
+    "email": "jane.smith@techsolutions.com",
+    "mobilePhone": "345-678-9012",
+    "officePhone": "087-654-3210",
+    "platform": "fb",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Alice",
+    "lastName": "Johnson",
+    "company": "Innovatech",
+    "email": "alice.johnson@innovatech.com",
+    "mobilePhone": "567-890-1234",
+    "officePhone": "076-543-2109",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Bob",
+    "lastName": "Brown",
+    "company": "Creative Solutions",
+    "email": "bob.brown@creativesolutions.com",
+    "mobilePhone": "789-012-3456",
+    "officePhone": "065-432-1098",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Charlie",
+    "lastName": "Wilson",
+    "company": "Tech Innovators",
+    "email": "charlie.wilson@techinnovators.com",
+    "mobilePhone": "901-234-5678",
+    "officePhone": "054-321-0987",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Emma",
+    "lastName": "Davis",
+    "company": "Digital Marketing Pro",
+    "email": "emma.davis@digitalmp.com",
+    "mobilePhone": "234-567-8901",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Michael",
+    "lastName": "Martinez",
+    "company": "CloudTech Systems",
+    "email": "michael.martinez@cloudtech.com",
+    "mobilePhone": "456-789-0123",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Sophia",
+    "lastName": "Garcia",
+    "company": "BizConsult Group",
+    "email": "sophia.garcia@bizconsult.com",
+    "mobilePhone": "678-901-2345",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "William",
+    "lastName": "Rodriguez",
+    "company": "Global Ventures",
+    "email": "william.rodriguez@globalv.com",
+    "mobilePhone": "890-123-4567",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Olivia",
+    "lastName": "Hernandez",
+    "company": "StartUp Hub",
+    "email": "olivia.hernandez@startuphub.com",
+    "mobilePhone": "012-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "James",
+    "lastName": "Lopez",
+    "company": "Enterprise Solutions",
+    "email": "james.lopez@enterprise.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Isabella",
+    "lastName": "Gonzalez",
+    "company": "Retail Dynamics",
+    "email": "isabella.gonzalez@retail.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Benjamin",
+    "lastName": "Wilson",
+    "company": "Finance Pro",
+    "email": "benjamin.wilson@financepro.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Mia",
+    "lastName": "Anderson",
+    "company": "Creative Agency",
+    "email": "mia.anderson@creative.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Lucas",
+    "lastName": "Thomas",
+    "company": "Tech Startup",
+    "email": "lucas.thomas@techstart.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Amelia",
+    "lastName": "Taylor",
+    "company": "Marketing Masters",
+    "email": "amelia.taylor@marketing.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Alexander",
+    "lastName": "Moore",
+    "company": "Data Analytics Inc",
+    "email": "alexander.moore@datalytics.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Charlotte",
+    "lastName": "Jackson",
+    "company": "eCommerce Solutions",
+    "email": "charlotte.jackson@ecommerce.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Daniel",
+    "lastName": "Martin",
+    "company": "Software Innovations",
+    "email": "daniel.martin@softinnov.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Harper",
+    "lastName": "Lee",
+    "company": "Business Growth Ltd",
+    "email": "harper.lee@bizgrowth.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Matthew",
+    "lastName": "Perez",
+    "company": "Digital Transformation",
+    "email": "matthew.perez@digitaltrans.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Evelyn",
+    "lastName": "Thompson",
+    "company": "Smart Solutions",
+    "email": "evelyn.thompson@smartsol.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Henry",
+    "lastName": "White",
+    "company": "Innovation Labs",
+    "email": "henry.white@innovlabs.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Abigail",
+    "lastName": "Harris",
+    "company": "Cloud Services Pro",
+    "email": "abigail.harris@cloudpro.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Sebastian",
+    "lastName": "Sanchez",
+    "company": "Tech Consulting",
+    "email": "sebastian.sanchez@techcons.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Emily",
+    "lastName": "Clark",
+    "company": "Venture Capital Group",
+    "email": "emily.clark@vcgroup.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Jackson",
+    "lastName": "Ramirez",
+    "company": "AI Solutions",
+    "email": "jackson.ramirez@aisol.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Avery",
+    "lastName": "Lewis",
+    "company": "Business Intelligence",
+    "email": "avery.lewis@bizintel.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Samuel",
+    "lastName": "Robinson",
+    "company": "Growth Strategies",
+    "email": "samuel.robinson@growthstrat.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Ella",
+    "lastName": "Walker",
+    "company": "Fintech Innovations",
+    "email": "ella.walker@fintech.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "David",
+    "lastName": "Young",
+    "company": "Digital Agency Pro",
+    "email": "david.young@digagency.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Scarlett",
+    "lastName": "Allen",
+    "company": "Startup Accelerator",
+    "email": "scarlett.allen@startacc.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Joseph",
+    "lastName": "King",
+    "company": "Enterprise Tech",
+    "email": "joseph.king@enttech.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Victoria",
+    "lastName": "Wright",
+    "company": "Marketing Automation",
+    "email": "victoria.wright@markauto.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Carter",
+    "lastName": "Scott",
+    "company": "Data Science Co",
+    "email": "carter.scott@datascience.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Grace",
+    "lastName": "Torres",
+    "company": "Business Analytics",
+    "email": "grace.torres@bizanalytics.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Owen",
+    "lastName": "Nguyen",
+    "company": "Tech Partners",
+    "email": "owen.nguyen@techpartners.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Chloe",
+    "lastName": "Hill",
+    "company": "Digital Growth",
+    "email": "chloe.hill@diggrowth.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Wyatt",
+    "lastName": "Flores",
+    "company": "SaaS Solutions",
+    "email": "wyatt.flores@saassol.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Zoey",
+    "lastName": "Green",
+    "company": "Cloud Computing Inc",
+    "email": "zoey.green@cloudcomp.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Grayson",
+    "lastName": "Adams",
+    "company": "Innovation Group",
+    "email": "grayson.adams@innovgroup.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Lily",
+    "lastName": "Nelson",
+    "company": "Tech Ventures",
+    "email": "lily.nelson@techvent.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Jack",
+    "lastName": "Baker",
+    "company": "Digital Services",
+    "email": "jack.baker@digservices.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Hannah",
+    "lastName": "Hall",
+    "company": "Business Tech",
+    "email": "hannah.hall@biztech.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Ryan",
+    "lastName": "Rivera",
+    "company": "Smart Analytics",
+    "email": "ryan.rivera@smartanalytics.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Addison",
+    "lastName": "Campbell",
+    "company": "Growth Partners",
+    "email": "addison.campbell@growthpart.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Nathan",
+    "lastName": "Mitchell",
+    "company": "Enterprise Cloud",
+    "email": "nathan.mitchell@entcloud.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Layla",
+    "lastName": "Carter",
+    "company": "Marketing Tech",
+    "email": "layla.carter@marktech.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Isaac",
+    "lastName": "Roberts",
+    "company": "Innovation Partners",
+    "email": "isaac.roberts@innovpart.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Zoe",
+    "lastName": "Gomez",
+    "company": "Tech Growth",
+    "email": "zoe.gomez@techgrowth.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Elijah",
+    "lastName": "Phillips",
+    "company": "Digital Innovation",
+    "email": "elijah.phillips@diginnov.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Aria",
+    "lastName": "Evans",
+    "company": "Business Solutions",
+    "email": "aria.evans@bizsol.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Luke",
+    "lastName": "Turner",
+    "company": "Cloud Tech Pro",
+    "email": "luke.turner@cloudtechpro.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Nora",
+    "lastName": "Diaz",
+    "company": "Smart Business",
+    "email": "nora.diaz@smartbiz.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Mason",
+    "lastName": "Parker",
+    "company": "Tech Solutions Ltd",
+    "email": "mason.parker@techsol.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Stella",
+    "lastName": "Cruz",
+    "company": "Digital Partners",
+    "email": "stella.cruz@digpartners.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Levi",
+    "lastName": "Edwards",
+    "company": "Innovation Tech",
+    "email": "levi.edwards@innovtech.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Paisley",
+    "lastName": "Collins",
+    "company": "Growth Solutions",
+    "email": "paisley.collins@growthsol.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Julian",
+    "lastName": "Reyes",
+    "company": "Business Tech Pro",
+    "email": "julian.reyes@biztechpro.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Savannah",
+    "lastName": "Stewart",
+    "company": "Enterprise Solutions",
+    "email": "savannah.stewart@entsol.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Leo",
+    "lastName": "Morris",
+    "company": "Digital Consulting",
+    "email": "leo.morris@digcons.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Aurora",
+    "lastName": "Murphy",
+    "company": "Tech Innovations Ltd",
+    "email": "aurora.murphy@techinnov.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Lincoln",
+    "lastName": "Cook",
+    "company": "Cloud Solutions Pro",
+    "email": "lincoln.cook@cloudsol.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Hazel",
+    "lastName": "Rogers",
+    "company": "Marketing Solutions",
+    "email": "hazel.rogers@marksol.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Hudson",
+    "lastName": "Morgan",
+    "company": "Smart Tech",
+    "email": "hudson.morgan@smarttech.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Penelope",
+    "lastName": "Peterson",
+    "company": "Business Growth Pro",
+    "email": "penelope.peterson@bizgrowthpro.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Mateo",
+    "lastName": "Cooper",
+    "company": "Innovation Solutions",
+    "email": "mateo.cooper@innovsol.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Ellie",
+    "lastName": "Reed",
+    "company": "Digital Tech Pro",
+    "email": "ellie.reed@digtechpro.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Ezra",
+    "lastName": "Bailey",
+    "company": "Tech Partners Ltd",
+    "email": "ezra.bailey@techpart.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Violet",
+    "lastName": "Bell",
+    "company": "Growth Tech",
+    "email": "violet.bell@growthtech.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Asher",
+    "lastName": "Gomez",
+    "company": "Enterprise Tech Pro",
+    "email": "asher.gomez@enttechpro.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Claire",
+    "lastName": "Kelly",
+    "company": "Business Innovation",
+    "email": "claire.kelly@bizinnov.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Adam",
+    "lastName": "Howard",
+    "company": "Cloud Services Ltd",
+    "email": "adam.howard@cloudserv.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Skylar",
+    "lastName": "Ward",
+    "company": "Smart Solutions Pro",
+    "email": "skylar.ward@smartsolpro.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Aaron",
+    "lastName": "Cox",
+    "company": "Tech Growth Ltd",
+    "email": "aaron.cox@techgrowth.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Bella",
+    "lastName": "Diaz",
+    "company": "Digital Business",
+    "email": "bella.diaz@digbiz.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Christian",
+    "lastName": "Richardson",
+    "company": "Innovation Services",
+    "email": "christian.richardson@innovserv.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Lucy",
+    "lastName": "Wood",
+    "company": "Marketing Pro",
+    "email": "lucy.wood@markpro.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Christopher",
+    "lastName": "Watson",
+    "company": "Business Cloud",
+    "email": "christopher.watson@bizcloud.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Anna",
+    "lastName": "Brooks",
+    "company": "Tech Consulting Ltd",
+    "email": "anna.brooks@techcons.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Joshua",
+    "lastName": "Bennett",
+    "company": "Growth Services",
+    "email": "joshua.bennett@growthserv.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Samantha",
+    "lastName": "Gray",
+    "company": "Digital Solutions Pro",
+    "email": "samantha.gray@digsolpro.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Andrew",
+    "lastName": "James",
+    "company": "Enterprise Services",
+    "email": "andrew.james@entserv.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Brooklyn",
+    "lastName": "Bennett",
+    "company": "Smart Marketing",
+    "email": "brooklyn.bennett@smartmark.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Caleb",
+    "lastName": "Powell",
+    "company": "Tech Business Pro",
+    "email": "caleb.powell@techbizpro.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Audrey",
+    "lastName": "Long",
+    "company": "Cloud Innovation",
+    "email": "audrey.long@cloudinnov.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Josiah",
+    "lastName": "Patterson",
+    "company": "Digital Ventures",
+    "email": "josiah.patterson@digvent.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Leah",
+    "lastName": "Hughes",
+    "company": "Business Partners",
+    "email": "leah.hughes@bizpart.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Gabriel",
+    "lastName": "Flores",
+    "company": "Innovation Cloud",
+    "email": "gabriel.flores@innovcloud.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Caroline",
+    "lastName": "Washington",
+    "company": "Growth Cloud",
+    "email": "caroline.washington@growthcloud.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Anthony",
+    "lastName": "Butler",
+    "company": "Tech Services Pro",
+    "email": "anthony.butler@techservpro.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Julia",
+    "lastName": "Simmons",
+    "company": "Digital Growth Pro",
+    "email": "julia.simmons@diggrowthpro.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Thomas",
+    "lastName": "Foster",
+    "company": "Smart Enterprise",
+    "email": "thomas.foster@smartent.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Aaliyah",
+    "lastName": "Gonzales",
+    "company": "Business Tech Ltd",
+    "email": "aaliyah.gonzales@biztechltd.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Maverick",
+    "lastName": "Bryant",
+    "company": "Cloud Partners",
+    "email": "maverick.bryant@cloudpart.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Madelyn",
+    "lastName": "Alexander",
+    "company": "Tech Innovation Pro",
+    "email": "madelyn.alexander@techinnov.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Dominic",
+    "lastName": "Russell",
+    "company": "Digital Enterprise",
+    "email": "dominic.russell@digent.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Kennedy",
+    "lastName": "Griffin",
+    "company": "Growth Partners Pro",
+    "email": "kennedy.griffin@growthpartpro.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Jaxon",
+    "lastName": "Hayes",
+    "company": "Innovation Business",
+    "email": "jaxon.hayes@innovbiz.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Elena",
+    "lastName": "Myers",
+    "company": "Smart Cloud Pro",
+    "email": "elena.myers@smartcloudpro.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Kai",
+    "lastName": "Ford",
+    "company": "Business Services Pro",
+    "email": "kai.ford@bizservpro.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Naomi",
+    "lastName": "Hamilton",
+    "company": "Tech Solutions Group",
+    "email": "naomi.hamilton@techsolgroup.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Xavier",
+    "lastName": "Graham",
+    "company": "Digital Partners Pro",
+    "email": "xavier.graham@digpartpro.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Maya",
+    "lastName": "Sullivan",
+    "company": "Enterprise Growth",
+    "email": "maya.sullivan@entgrowth.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Colton",
+    "lastName": "Wallace",
+    "company": "Cloud Business Pro",
+    "email": "colton.wallace@cloudbizpro.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Kinsley",
+    "lastName": "Woods",
+    "company": "Marketing Innovation",
+    "email": "kinsley.woods@markinnov.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Bentley",
+    "lastName": "Cole",
+    "company": "Smart Growth Pro",
+    "email": "bentley.cole@smartgrowthpro.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Willow",
+    "lastName": "West",
+    "company": "Tech Enterprise Ltd",
+    "email": "willow.west@techentltd.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Carson",
+    "lastName": "Jordan",
+    "company": "Digital Cloud Pro",
+    "email": "carson.jordan@digcloudpro.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Alice",
+    "lastName": "Owens",
+    "company": "Business Growth Ltd",
+    "email": "alice.owens@bizgrowthltd.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Landon",
+    "lastName": "Reynolds",
+    "company": "Innovation Partners Pro",
+    "email": "landon.reynolds@innovpartpro.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Sarah",
+    "lastName": "Fisher",
+    "company": "Cloud Growth Pro",
+    "email": "sarah.fisher@cloudgrowthpro.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Jonathan",
+    "lastName": "Ellis",
+    "company": "Tech Marketing Pro",
+    "email": "jonathan.ellis@techmarkpro.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Maria",
+    "lastName": "Porter",
+    "company": "Digital Business Ltd",
+    "email": "maria.porter@digbizltd.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Nicholas",
+    "lastName": "Mills",
+    "company": "Smart Innovation Pro",
+    "email": "nicholas.mills@smartinnovpro.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Rebecca",
+    "lastName": "Pierce",
+    "company": "Enterprise Solutions Ltd",
+    "email": "rebecca.pierce@entsolltd.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Tyler",
+    "lastName": "George",
+    "company": "Growth Services Pro",
+    "email": "tyler.george@growthservpro.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Lauren",
+    "lastName": "Mason",
+    "company": "Business Cloud Ltd",
+    "email": "lauren.mason@bizcloudltd.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Brandon",
+    "lastName": "Dixon",
+    "company": "Tech Partners Group",
+    "email": "brandon.dixon@techpartgroup.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Katherine",
+    "lastName": "Hunt",
+    "company": "Digital Innovation Ltd",
+    "email": "katherine.hunt@diginnovltd.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Kevin",
+    "lastName": "Ferguson",
+    "company": "Cloud Consulting Pro",
+    "email": "kevin.ferguson@cloudconspro.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Michelle",
+    "lastName": "Nichols",
+    "company": "Marketing Growth Ltd",
+    "email": "michelle.nichols@markgrowthltd.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Austin",
+    "lastName": "Williamson",
+    "company": "Smart Tech Solutions",
+    "email": "austin.williamson@smarttechsol.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Amanda",
+    "lastName": "Daniels",
+    "company": "Business Innovation Pro",
+    "email": "amanda.daniels@bizinnovpro.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Jordan",
+    "lastName": "Hudson",
+    "company": "Enterprise Tech Group",
+    "email": "jordan.hudson@enttechgroup.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Stephanie",
+    "lastName": "Carroll",
+    "company": "Growth Tech Ltd",
+    "email": "stephanie.carroll@growthtechltd.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Jason",
+    "lastName": "Freeman",
+    "company": "Digital Services Group",
+    "email": "jason.freeman@digservgroup.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Nicole",
+    "lastName": "Webb",
+    "company": "Cloud Marketing Pro",
+    "email": "nicole.webb@cloudmarkpro.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Justin",
+    "lastName": "Simpson",
+    "company": "Innovation Growth Ltd",
+    "email": "justin.simpson@innovgrowthltd.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Angela",
+    "lastName": "Stevens",
+    "company": "Tech Business Group",
+    "email": "angela.stevens@techbizgroup.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Patrick",
+    "lastName": "Tucker",
+    "company": "Smart Cloud Solutions",
+    "email": "patrick.tucker@smartcloudsol.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Melissa",
+    "lastName": "Hicks",
+    "company": "Business Partners Group",
+    "email": "melissa.hicks@bizpartgroup.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Timothy",
+    "lastName": "Crawford",
+    "company": "Digital Tech Solutions",
+    "email": "timothy.crawford@digtechsol.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Rachel",
+    "lastName": "Boyd",
+    "company": "Enterprise Partners Pro",
+    "email": "rachel.boyd@entpartpro.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Eric",
+    "lastName": "Palmer",
+    "company": "Growth Innovation Ltd",
+    "email": "eric.palmer@growthinnovltd.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Kimberly",
+    "lastName": "Spencer",
+    "company": "Cloud Services Group",
+    "email": "kimberly.spencer@cloudservgroup.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Brian",
+    "lastName": "Lawson",
+    "company": "Marketing Tech Solutions",
+    "email": "brian.lawson@marktechsol.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Jennifer",
+    "lastName": "Garrett",
+    "company": "Smart Business Group",
+    "email": "jennifer.garrett@smartbizgroup.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Mark",
+    "lastName": "Perkins",
+    "company": "Tech Growth Solutions",
+    "email": "mark.perkins@techgrowthsol.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Lisa",
+    "lastName": "Burns",
+    "company": "Digital Solutions Group",
+    "email": "lisa.burns@digsolgroup.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Steven",
+    "lastName": "Cole",
+    "company": "Innovation Tech Solutions",
+    "email": "steven.cole@innovtechsol.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Karen",
+    "lastName": "Holt",
+    "company": "Business Tech Solutions",
+    "email": "karen.holt@biztechsol.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Jeffrey",
+    "lastName": "Barker",
+    "company": "Enterprise Cloud Solutions",
+    "email": "jeffrey.barker@entcloudsol.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Laura",
+    "lastName": "Armstrong",
+    "company": "Cloud Innovation Group",
+    "email": "laura.armstrong@cloudinnovgroup.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Jacob",
+    "lastName": "Grant",
+    "company": "Smart Services Pro",
+    "email": "jacob.grant@smartservpro.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Brittany",
+    "lastName": "Wheeler",
+    "company": "Growth Marketing Ltd",
+    "email": "brittany.wheeler@growthmarkltd.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Scott",
+    "lastName": "Wells",
+    "company": "Digital Enterprise Pro",
+    "email": "scott.wells@digentpro.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Christina",
+    "lastName": "Stone",
+    "company": "Tech Consulting Solutions",
+    "email": "christina.stone@techconssol.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "George",
+    "lastName": "Spencer",
+    "company": "Business Solutions Group",
+    "email": "george.spencer@bizsolgroup.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Danielle",
+    "lastName": "Black",
+    "company": "Cloud Tech Group",
+    "email": "danielle.black@cloudtechgroup.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Peter",
+    "lastName": "Shaw",
+    "company": "Innovation Services Pro",
+    "email": "peter.shaw@innovservpro.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Megan",
+    "lastName": "Rose",
+    "company": "Marketing Partners Ltd",
+    "email": "megan.rose@markpartltd.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Raymond",
+    "lastName": "Knight",
+    "company": "Smart Growth Solutions",
+    "email": "raymond.knight@smartgrowthsol.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Catherine",
+    "lastName": "Meyer",
+    "company": "Enterprise Business Pro",
+    "email": "catherine.meyer@entbizpro.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Douglas",
+    "lastName": "Fox",
+    "company": "Digital Marketing Group",
+    "email": "douglas.fox@digmarkgroup.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Pamela",
+    "lastName": "Warren",
+    "company": "Tech Enterprise Solutions",
+    "email": "pamela.warren@techentsol.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Keith",
+    "lastName": "Pierce",
+    "company": "Cloud Business Solutions",
+    "email": "keith.pierce@cloudbiz sol.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Deborah",
+    "lastName": "Harper",
+    "company": "Growth Consulting Ltd",
+    "email": "deborah.harper@growthconsltd.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Dennis",
+    "lastName": "Sims",
+    "company": "Innovation Marketing Pro",
+    "email": "dennis.sims@innovmarkpro.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Sharon",
+    "lastName": "Burke",
+    "company": "Smart Enterprise Solutions",
+    "email": "sharon.burke@smartentsol.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Gerald",
+    "lastName": "Mason",
+    "company": "Business Cloud Group",
+    "email": "gerald.mason@bizcloudgroup.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Cynthia",
+    "lastName": "Hunt",
+    "company": "Tech Services Solutions",
+    "email": "cynthia.hunt@techservsol.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Kenneth",
+    "lastName": "Carr",
+    "company": "Digital Growth Group",
+    "email": "kenneth.carr@diggrowthgroup.com",
+    "mobilePhone": "456-678-9012",
+    "officePhone": "890-321-4567",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Helen",
+    "lastName": "Burns",
+    "company": "Cloud Partners Solutions",
+    "email": "helen.burns@cloudpartsol.com",
+    "mobilePhone": "567-789-0123",
+    "officePhone": "901-432-5678",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Frank",
+    "lastName": "Morrison",
+    "company": "Marketing Innovation Pro",
+    "email": "frank.morrison@markinnovpro.com",
+    "mobilePhone": "678-890-1234",
+    "officePhone": "012-543-6789",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Diane",
+    "lastName": "Day",
+    "company": "Smart Tech Group",
+    "email": "diane.day@smarttechgroup.com",
+    "mobilePhone": "789-901-2345",
+    "officePhone": "123-654-7890",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Larry",
+    "lastName": "Harrison",
+    "company": "Enterprise Growth Solutions",
+    "email": "larry.harrison@entgrowthsol.com",
+    "mobilePhone": "890-012-3456",
+    "officePhone": "234-765-8901",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Joyce",
+    "lastName": "Murphy",
+    "company": "Business Innovation Group",
+    "email": "joyce.murphy@bizinnovgroup.com",
+    "mobilePhone": "901-123-4567",
+    "officePhone": "345-876-9012",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Terry",
+    "lastName": "Hicks",
+    "company": "Digital Cloud Solutions",
+    "email": "terry.hicks@digcloudsol.com",
+    "mobilePhone": "012-234-5678",
+    "officePhone": "456-987-0123",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Gloria",
+    "lastName": "Bishop",
+    "company": "Tech Partners Solutions",
+    "email": "gloria.bishop@techpartsol.com",
+    "mobilePhone": "123-345-6789",
+    "officePhone": "567-098-1234",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Carl",
+    "lastName": "Welch",
+    "company": "Growth Business Pro",
+    "email": "carl.welch@growthbizpro.com",
+    "mobilePhone": "234-456-7890",
+    "officePhone": "678-109-2345",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Teresa",
+    "lastName": "Moss",
+    "company": "Cloud Marketing Solutions",
+    "email": "teresa.moss@cloudmarksol.com",
+    "mobilePhone": "345-567-8901",
+    "officePhone": "789-210-3456",
+    "platform": "ig",
+    "status": "Unsuitable"
+  }
+]

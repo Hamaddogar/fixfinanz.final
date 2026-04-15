@@ -1,0 +1,1722 @@
+[
+  {
+    "firstName": "Klaus",
+    "lastName": "Franke",
+    "company": "Ost Handel GmbH",
+    "email": "klaus.franke@osthandel.com",
+    "mobilePhone": "+49 1523 7864011",
+    "officePhone": "+49 395 852 60327",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Karin",
+    "lastName": "Schwarz",
+    "company": "Marketing e.K.",
+    "email": "karin.schwarz@marketing.org",
+    "mobilePhone": "+49 1575 173463",
+    "officePhone": "+49 561 097 86656",
+    "platform": "fb",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Gabriele",
+    "lastName": "Schmitt",
+    "company": "Web OHG",
+    "email": "gabriele.schmitt@web.com",
+    "mobilePhone": "+49 170 05167123",
+    "officePhone": "+49 681 567 15366",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Lars",
+    "lastName": "Seidel",
+    "company": "Software UG",
+    "email": "lars.seidel@software.com",
+    "mobilePhone": "+49 1526 573692",
+    "officePhone": "+49 89 421 995397",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Jens",
+    "lastName": "Schröder",
+    "company": "Analytics GmbH",
+    "email": "jens.schroeder@analytics.com",
+    "mobilePhone": "+49 170 70490699",
+    "officePhone": "+49 6151 744 3552",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Vanessa",
+    "lastName": "Krause",
+    "company": "Group GmbH & Co. KG",
+    "email": "vanessa.krause@group.net",
+    "mobilePhone": "+49 1525 0264212",
+    "officePhone": "+49 234 330 72398",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Erik",
+    "lastName": "Martin",
+    "company": "Stuttgart Produktion UG",
+    "email": "erik.martin@stuttgartproduk.net",
+    "mobilePhone": "+49 1578 0980326",
+    "officePhone": "+49 681 851 78669",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Markus",
+    "lastName": "Kühn",
+    "company": "IT KG",
+    "email": "markus.kuehn@it.eu",
+    "mobilePhone": "+49 160 08283621",
+    "officePhone": "+49 211 593 02120",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Stefanie",
+    "lastName": "Lange",
+    "company": "Düsseldorf Media GmbH",
+    "email": "stefanie.lange@dsseldorfmedia.net",
+    "mobilePhone": "+49 159 57816314",
+    "officePhone": "+49 511 550 77432",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Daniel",
+    "lastName": "König",
+    "company": "Rhein Digital UG",
+    "email": "daniel.koenig@rheindigital.de",
+    "mobilePhone": "+49 1570 0121540",
+    "officePhone": "+49 228 708 13933",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Joachim",
+    "lastName": "Werner",
+    "company": "Produktion UG",
+    "email": "joachim.werner@produktion.com",
+    "mobilePhone": "+49 173 8252995",
+    "officePhone": "+49 561 936 03176",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Eva",
+    "lastName": "Baumann",
+    "company": "Tech GmbH",
+    "email": "eva.baumann@tech.com",
+    "mobilePhone": "+49 1573 906479",
+    "officePhone": "+49 681 831 53371",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Ursula",
+    "lastName": "Graf",
+    "company": "Pro KG",
+    "email": "ursula.graf@pro.de",
+    "mobilePhone": "+49 1517 6318373",
+    "officePhone": "+49 911 766 83771",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Ulrich",
+    "lastName": "Hartmann",
+    "company": "Marketing UG",
+    "email": "ulrich.hartmann@marketing.eu",
+    "mobilePhone": "+49 1514 3128108",
+    "officePhone": "+49 9131 187 6825",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Tobias",
+    "lastName": "Kühn",
+    "company": "Süd Produktion e.K.",
+    "email": "tobias.kuehn@sdproduktion.org",
+    "mobilePhone": "+49 1520 6628908",
+    "officePhone": "+49 511 257 29600",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Robert",
+    "lastName": "Schäfer",
+    "company": "Media KG",
+    "email": "robert.schaefer@media.net",
+    "mobilePhone": "+49 1526 643498",
+    "officePhone": "+49 561 294 30440",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Birgit",
+    "lastName": "Lange",
+    "company": "Business KG",
+    "email": "birgit.lange@business.de",
+    "mobilePhone": "+49 1570 554919",
+    "officePhone": "+49 621 226 04181",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Daniel",
+    "lastName": "Bauer",
+    "company": "Communications GmbH",
+    "email": "daniel.bauer@communications.net",
+    "mobilePhone": "+49 1520 858775",
+    "officePhone": "+49 6151 236 4804",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Bernd",
+    "lastName": "Peters",
+    "company": "Handel GmbH",
+    "email": "bernd.peters@handel.de",
+    "mobilePhone": "+49 151 30455983",
+    "officePhone": "+49 511 791 63437",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Felix",
+    "lastName": "Wagner",
+    "company": "Tech AG",
+    "email": "felix.wagner@tech.com",
+    "mobilePhone": "+49 173 7075575",
+    "officePhone": "+49 391 605 49339",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Sabine",
+    "lastName": "Kaiser",
+    "company": "Consulting GmbH",
+    "email": "sabine.kaiser@consulting.org",
+    "mobilePhone": "+49 172 84390945",
+    "officePhone": "+49 30 385 348146",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Tim",
+    "lastName": "Braun",
+    "company": "Smart KG",
+    "email": "tim.braun@smart.de",
+    "mobilePhone": "+49 174 22397588",
+    "officePhone": "+49 211 489 87722",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Oliver",
+    "lastName": "Baumann",
+    "company": "Berlin Produktion e.K.",
+    "email": "oliver.baumann@berlinproduktio.net",
+    "mobilePhone": "+49 1511 6785740",
+    "officePhone": "+49 231 778 52838",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Markus",
+    "lastName": "Kaiser",
+    "company": "Beratung GmbH",
+    "email": "markus.kaiser@beratung.eu",
+    "mobilePhone": "+49 163 4868322",
+    "officePhone": "+49 371 778 59238",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Tim",
+    "lastName": "Braun",
+    "company": "Media e.K.",
+    "email": "tim.braun@media.eu",
+    "mobilePhone": "+49 175 45459662",
+    "officePhone": "+49 201 594 81166",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Christiane",
+    "lastName": "Schwarz",
+    "company": "Design UG",
+    "email": "christiane.schwarz@design.eu",
+    "mobilePhone": "+49 179 45991103",
+    "officePhone": "+49 234 374 61281",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Elena",
+    "lastName": "Gross",
+    "company": "Vertrieb OHG",
+    "email": "elena.gross@vertrieb.de",
+    "mobilePhone": "+49 160 9739541",
+    "officePhone": "+49 6151 562 1383",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Ursula",
+    "lastName": "Peters",
+    "company": "Essen Innovation UG",
+    "email": "ursula.peters@esseninnovation.net",
+    "mobilePhone": "+49 151 62314863",
+    "officePhone": "+49 371 965 14100",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Nicole",
+    "lastName": "Möller",
+    "company": "IT UG",
+    "email": "nicole.moeller@it.org",
+    "mobilePhone": "+49 1520 8008812",
+    "officePhone": "+49 40 853 644337",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Stefanie",
+    "lastName": "Zimmermann",
+    "company": "Leipzig Business GmbH & Co. KG",
+    "email": "stefanie.zimmermann@leipzigbusiness.net",
+    "mobilePhone": "+49 178 0662122",
+    "officePhone": "+49 421 550 35020",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Maria",
+    "lastName": "Schmitt",
+    "company": "Finanz OHG",
+    "email": "maria.schmitt@finanz.org",
+    "mobilePhone": "+49 171 5085744",
+    "officePhone": "+49 9131 268 2669",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Markus",
+    "lastName": "Schuster",
+    "company": "Nürnberg Web e.K.",
+    "email": "markus.schuster@nrnbergweb.de",
+    "mobilePhone": "+49 152 6880620",
+    "officePhone": "+49 341 977 63748",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Tim",
+    "lastName": "Brandt",
+    "company": "Hamburg Tech KG",
+    "email": "tim.brandt@hamburgtech.de",
+    "mobilePhone": "+49 1521 753063",
+    "officePhone": "+49 391 529 31854",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Stefan",
+    "lastName": "Thomas",
+    "company": "Media AG",
+    "email": "stefan.thomas@media.net",
+    "mobilePhone": "+49 173 28586764",
+    "officePhone": "+49 228 395 11488",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Robert",
+    "lastName": "Albrecht",
+    "company": "Düsseldorf Future e.K.",
+    "email": "robert.albrecht@dsseldorffuture.eu",
+    "mobilePhone": "+49 1577 7715980",
+    "officePhone": "+49 641 197 93794",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Martina",
+    "lastName": "Schröder",
+    "company": "Rhein Communications GmbH & Co. KG",
+    "email": "martina.schroeder@rheincommunicat.de",
+    "mobilePhone": "+49 162 6237060",
+    "officePhone": "+49 711 744 72620",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Diana",
+    "lastName": "Peters",
+    "company": "Dortmund Media AG",
+    "email": "diana.peters@dortmundmedia.eu",
+    "mobilePhone": "+49 177 0642030",
+    "officePhone": "+49 8142 615 7404",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Jana",
+    "lastName": "Möller",
+    "company": "Systems OHG",
+    "email": "jana.moeller@systems.com",
+    "mobilePhone": "+49 176 2558813",
+    "officePhone": "+49 431 859 14452",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Dirk",
+    "lastName": "Mayer",
+    "company": "Hannover Expert KG",
+    "email": "dirk.mayer@hannoverexpert.eu",
+    "mobilePhone": "+49 179 55024078",
+    "officePhone": "+49 641 905 57934",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Yvonne",
+    "lastName": "Berger",
+    "company": "Vertrieb KG",
+    "email": "yvonne.berger@vertrieb.net",
+    "mobilePhone": "+49 170 6506099",
+    "officePhone": "+49 711 208 06143",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Udo",
+    "lastName": "Seidel",
+    "company": "Bremen Consulting e.K.",
+    "email": "udo.seidel@bremenconsultin.org",
+    "mobilePhone": "+49 1516 999647",
+    "officePhone": "+49 351 598 73097",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Jana",
+    "lastName": "Jung",
+    "company": "Group GmbH & Co. KG",
+    "email": "jana.jung@group.net",
+    "mobilePhone": "+49 1521 692527",
+    "officePhone": "+49 228 033 17220",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Heinrich",
+    "lastName": "Ernst",
+    "company": "Future UG",
+    "email": "heinrich.ernst@future.de",
+    "mobilePhone": "+49 175 60781917",
+    "officePhone": "+49 711 299 77140",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Manfred",
+    "lastName": "Gross",
+    "company": "Dresden Engineering KG",
+    "email": "manfred.gross@dresdenengineer.com",
+    "mobilePhone": "+49 1570 441871",
+    "officePhone": "+49 211 928 21849",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Christiane",
+    "lastName": "Ernst",
+    "company": "Software GmbH & Co. KG",
+    "email": "christiane.ernst@software.org",
+    "mobilePhone": "+49 1579 693442",
+    "officePhone": "+49 641 569 69993",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Ingrid",
+    "lastName": "Peters",
+    "company": "Business GmbH",
+    "email": "ingrid.peters@business.de",
+    "mobilePhone": "+49 171 56171330",
+    "officePhone": "+49 6151 534 9854",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Melanie",
+    "lastName": "Kühn",
+    "company": "Enterprise OHG",
+    "email": "melanie.kuehn@enterprise.eu",
+    "mobilePhone": "+49 1521 8230381",
+    "officePhone": "+49 431 230 64623",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Christian",
+    "lastName": "Kunz",
+    "company": "Growth GmbH & Co. KG",
+    "email": "christian.kunz@growth.eu",
+    "mobilePhone": "+49 157 52644086",
+    "officePhone": "+49 391 305 73515",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Melanie",
+    "lastName": "Fuchs",
+    "company": "Nord Innovation OHG",
+    "email": "melanie.fuchs@nordinnovation.com",
+    "mobilePhone": "+49 1517 969295",
+    "officePhone": "+49 331 301 02972",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Erik",
+    "lastName": "Schulze",
+    "company": "Hannover Prime KG",
+    "email": "erik.schulze@hannoverprime.org",
+    "mobilePhone": "+49 1579 1155556",
+    "officePhone": "+49 681 184 06740",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Oliver",
+    "lastName": "Lehmann",
+    "company": "Prime AG",
+    "email": "oliver.lehmann@prime.net",
+    "mobilePhone": "+49 1570 849297",
+    "officePhone": "+49 221 767 76450",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Anna",
+    "lastName": "Bauer",
+    "company": "Düsseldorf Systems OHG",
+    "email": "anna.bauer@dsseldorfsystem.org",
+    "mobilePhone": "+49 1511 1824022",
+    "officePhone": "+49 711 368 03742",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Ursula",
+    "lastName": "Mayer",
+    "company": "Web AG",
+    "email": "ursula.mayer@web.org",
+    "mobilePhone": "+49 177 3593449",
+    "officePhone": "+49 203 271 04343",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Maria",
+    "lastName": "Schmidt",
+    "company": "Digital OHG",
+    "email": "maria.schmidt@digital.eu",
+    "mobilePhone": "+49 1516 562217",
+    "officePhone": "+49 395 237 26496",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Anna",
+    "lastName": "Heinrich",
+    "company": "Web e.K.",
+    "email": "anna.heinrich@web.net",
+    "mobilePhone": "+49 160 3632001",
+    "officePhone": "+49 8142 792 9584",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Sabine",
+    "lastName": "Sommer",
+    "company": "Software KG",
+    "email": "sabine.sommer@software.com",
+    "mobilePhone": "+49 162 6604915",
+    "officePhone": "+49 391 259 64905",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Klaus",
+    "lastName": "Schmidt",
+    "company": "Leipzig Consulting UG",
+    "email": "klaus.schmidt@leipzigconsulti.net",
+    "mobilePhone": "+49 1511 548025",
+    "officePhone": "+49 711 267 85646",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Felix",
+    "lastName": "Sommer",
+    "company": "Analytics AG",
+    "email": "felix.sommer@analytics.eu",
+    "mobilePhone": "+49 1578 7663297",
+    "officePhone": "+49 641 375 93937",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Dirk",
+    "lastName": "Schäfer",
+    "company": "Süd Prime e.K.",
+    "email": "dirk.schaefer@sdprime.de",
+    "mobilePhone": "+49 1578 8587634",
+    "officePhone": "+49 331 897 01182",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Wolfgang",
+    "lastName": "Klein",
+    "company": "Finanz OHG",
+    "email": "wolfgang.klein@finanz.eu",
+    "mobilePhone": "+49 151 20613611",
+    "officePhone": "+49 211 255 81968",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Franziska",
+    "lastName": "Braun",
+    "company": "Logistik OHG",
+    "email": "franziska.braun@logistik.eu",
+    "mobilePhone": "+49 1575 950143",
+    "officePhone": "+49 395 542 43289",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Petra",
+    "lastName": "Schmidt",
+    "company": "Finanz e.K.",
+    "email": "petra.schmidt@finanz.de",
+    "mobilePhone": "+49 173 11485979",
+    "officePhone": "+49 40 806 701259",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Tina",
+    "lastName": "Jung",
+    "company": "Partners OHG",
+    "email": "tina.jung@partners.net",
+    "mobilePhone": "+49 172 36165067",
+    "officePhone": "+49 30 064 630816",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Klaus",
+    "lastName": "Hahn",
+    "company": "Leipzig Expert GmbH",
+    "email": "klaus.hahn@leipzigexpert.org",
+    "mobilePhone": "+49 1574 823615",
+    "officePhone": "+49 234 779 29846",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Silke",
+    "lastName": "Ludwig",
+    "company": "Systems KG",
+    "email": "silke.ludwig@systems.com",
+    "mobilePhone": "+49 173 3211265",
+    "officePhone": "+49 911 919 99230",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Heike",
+    "lastName": "Schneider",
+    "company": "Smart AG",
+    "email": "heike.schneider@smart.org",
+    "mobilePhone": "+49 159 3208187",
+    "officePhone": "+49 69 933 393637",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Franziska",
+    "lastName": "Krüger",
+    "company": "Services GmbH & Co. KG",
+    "email": "franziska.krueger@services.eu",
+    "mobilePhone": "+49 151 1693594",
+    "officePhone": "+49 361 506 31474",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Lukas",
+    "lastName": "Roth",
+    "company": "Immobilien KG",
+    "email": "lukas.roth@immobilien.net",
+    "mobilePhone": "+49 177 25994344",
+    "officePhone": "+49 371 916 85309",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Helga",
+    "lastName": "Ernst",
+    "company": "Hamburg Consulting AG",
+    "email": "helga.ernst@hamburgconsulti.net",
+    "mobilePhone": "+49 178 0620465",
+    "officePhone": "+49 89 852 322246",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Sabine",
+    "lastName": "Schuster",
+    "company": "Nürnberg Quality GmbH",
+    "email": "sabine.schuster@nrnbergquality.de",
+    "mobilePhone": "+49 1573 215868",
+    "officePhone": "+49 8142 537 3967",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Jan",
+    "lastName": "Wagner",
+    "company": "Solutions GmbH & Co. KG",
+    "email": "jan.wagner@solutions.eu",
+    "mobilePhone": "+49 1526 473335",
+    "officePhone": "+49 361 289 20713",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Christiane",
+    "lastName": "Schuster",
+    "company": "Expert KG",
+    "email": "christiane.schuster@expert.de",
+    "mobilePhone": "+49 1574 6177982",
+    "officePhone": "+49 7141 388 5668",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Stefan",
+    "lastName": "Koch",
+    "company": "Rhein Produktion GmbH & Co. KG",
+    "email": "stefan.koch@rheinproduktion.net",
+    "mobilePhone": "+49 172 1084226",
+    "officePhone": "+49 421 582 91865",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Andreas",
+    "lastName": "Huber",
+    "company": "Future OHG",
+    "email": "andreas.huber@future.com",
+    "mobilePhone": "+49 1522 537896",
+    "officePhone": "+49 211 895 62079",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Stefanie",
+    "lastName": "Meier",
+    "company": "Partners GmbH",
+    "email": "stefanie.meier@partners.de",
+    "mobilePhone": "+49 159 9146994",
+    "officePhone": "+49 361 284 56216",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Diana",
+    "lastName": "Berger",
+    "company": "Dresden Produktion GmbH & Co. KG",
+    "email": "diana.berger@dresdenprodukti.eu",
+    "mobilePhone": "+49 1515 981367",
+    "officePhone": "+49 421 657 06749",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Rainer",
+    "lastName": "Meier",
+    "company": "Leipzig Beratung AG",
+    "email": "rainer.meier@leipzigberatung.eu",
+    "mobilePhone": "+49 1579 9090037",
+    "officePhone": "+49 234 122 86070",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Heike",
+    "lastName": "Baumann",
+    "company": "Köln Media GmbH",
+    "email": "heike.baumann@klnmedia.de",
+    "mobilePhone": "+49 171 93583429",
+    "officePhone": "+49 211 186 03992",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Tobias",
+    "lastName": "Hesse",
+    "company": "Hamburg Produktion AG",
+    "email": "tobias.hesse@hamburgprodukti.eu",
+    "mobilePhone": "+49 178 75022545",
+    "officePhone": "+49 89 961 815716",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Dirk",
+    "lastName": "Mayer",
+    "company": "Analytics KG",
+    "email": "dirk.mayer@analytics.de",
+    "mobilePhone": "+49 175 9897369",
+    "officePhone": "+49 421 435 12943",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Jan",
+    "lastName": "Maier",
+    "company": "Engineering AG",
+    "email": "jan.maier@engineering.com",
+    "mobilePhone": "+49 1525 427320",
+    "officePhone": "+49 341 198 33205",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Friedrich",
+    "lastName": "Fuchs",
+    "company": "München Communications e.K.",
+    "email": "friedrich.fuchs@mnchencommunica.net",
+    "mobilePhone": "+49 172 7803393",
+    "officePhone": "+49 9131 979 2461",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Nicole",
+    "lastName": "Schäfer",
+    "company": "Cloud UG",
+    "email": "nicole.schaefer@cloud.net",
+    "mobilePhone": "+49 1525 281837",
+    "officePhone": "+49 331 919 02454",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Jürgen",
+    "lastName": "Pohl",
+    "company": "Essen Logistik e.K.",
+    "email": "juergen.pohl@essenlogistik.com",
+    "mobilePhone": "+49 170 0909709",
+    "officePhone": "+49 9131 114 0788",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Barbara",
+    "lastName": "Jung",
+    "company": "Vertrieb UG",
+    "email": "barbara.jung@vertrieb.net",
+    "mobilePhone": "+49 152 22521352",
+    "officePhone": "+49 431 525 54903",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Udo",
+    "lastName": "Huber",
+    "company": "IT KG",
+    "email": "udo.huber@it.org",
+    "mobilePhone": "+49 172 32780331",
+    "officePhone": "+49 361 281 14129",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Silke",
+    "lastName": "Franke",
+    "company": "Nord Group AG",
+    "email": "silke.franke@nordgroup.org",
+    "mobilePhone": "+49 162 0397893",
+    "officePhone": "+49 511 533 27098",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Oliver",
+    "lastName": "Martin",
+    "company": "Communications e.K.",
+    "email": "oliver.martin@communications.net",
+    "mobilePhone": "+49 1520 3857454",
+    "officePhone": "+49 911 510 26120",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Melanie",
+    "lastName": "Hofmann",
+    "company": "Hamburg Business OHG",
+    "email": "melanie.hofmann@hamburgbusiness.de",
+    "mobilePhone": "+49 176 2665368",
+    "officePhone": "+49 511 708 80401",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Karin",
+    "lastName": "Schröder",
+    "company": "Smart AG",
+    "email": "karin.schroeder@smart.com",
+    "mobilePhone": "+49 159 6788003",
+    "officePhone": "+49 341 049 82261",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Lukas",
+    "lastName": "Möller",
+    "company": "Smart GmbH",
+    "email": "lukas.moeller@smart.eu",
+    "mobilePhone": "+49 177 99287159",
+    "officePhone": "+49 203 206 37791",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Klaus",
+    "lastName": "Bauer",
+    "company": "Logistik UG",
+    "email": "klaus.bauer@logistik.eu",
+    "mobilePhone": "+49 162 53595270",
+    "officePhone": "+49 9131 197 8076",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Gabriele",
+    "lastName": "Martin",
+    "company": "Expert AG",
+    "email": "gabriele.martin@expert.eu",
+    "mobilePhone": "+49 1574 441700",
+    "officePhone": "+49 211 775 23695",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Klaus",
+    "lastName": "Albrecht",
+    "company": "Bayern Digital e.K.",
+    "email": "klaus.albrecht@bayerndigital.com",
+    "mobilePhone": "+49 177 23266038",
+    "officePhone": "+49 361 057 11856",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Regina",
+    "lastName": "Hesse",
+    "company": "Engineering KG",
+    "email": "regina.hesse@engineering.net",
+    "mobilePhone": "+49 176 4442494",
+    "officePhone": "+49 511 757 39018",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Felix",
+    "lastName": "Gross",
+    "company": "Prime OHG",
+    "email": "felix.gross@prime.eu",
+    "mobilePhone": "+49 1523 332291",
+    "officePhone": "+49 681 544 22013",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Manfred",
+    "lastName": "Hartmann",
+    "company": "Düsseldorf Technologie GmbH & Co. KG",
+    "email": "manfred.hartmann@dsseldorftechno.net",
+    "mobilePhone": "+49 157 5919306",
+    "officePhone": "+49 201 354 12134",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Jens",
+    "lastName": "Kaiser",
+    "company": "Süd Next GmbH",
+    "email": "jens.kaiser@sdnext.eu",
+    "mobilePhone": "+49 1579 442801",
+    "officePhone": "+49 511 213 53839",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Kristin",
+    "lastName": "Zimmermann",
+    "company": "Dresden Growth KG",
+    "email": "kristin.zimmermann@dresdengrowth.eu",
+    "mobilePhone": "+49 160 51812323",
+    "officePhone": "+49 621 881 06086",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Hans",
+    "lastName": "Becker",
+    "company": "Essen Cloud AG",
+    "email": "hans.becker@essencloud.de",
+    "mobilePhone": "+49 1520 7113080",
+    "officePhone": "+49 421 851 57295",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Alexander",
+    "lastName": "Huber",
+    "company": "Prime GmbH",
+    "email": "alexander.huber@prime.net",
+    "mobilePhone": "+49 179 6125308",
+    "officePhone": "+49 351 979 84916",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Oliver",
+    "lastName": "Ludwig",
+    "company": "Services e.K.",
+    "email": "oliver.ludwig@services.com",
+    "mobilePhone": "+49 159 7040160",
+    "officePhone": "+49 421 687 45782",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Gisela",
+    "lastName": "Wolf",
+    "company": "Software AG",
+    "email": "gisela.wolf@software.com",
+    "mobilePhone": "+49 177 97899325",
+    "officePhone": "+49 395 729 38018",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Petra",
+    "lastName": "Baumann",
+    "company": "Quality GmbH",
+    "email": "petra.baumann@quality.net",
+    "mobilePhone": "+49 151 1219561",
+    "officePhone": "+49 234 312 91124",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Markus",
+    "lastName": "Hartmann",
+    "company": "Web e.K.",
+    "email": "markus.hartmann@web.com",
+    "mobilePhone": "+49 1523 751409",
+    "officePhone": "+49 341 091 60845",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Ingrid",
+    "lastName": "Huber",
+    "company": "Bayern Smart GmbH & Co. KG",
+    "email": "ingrid.huber@bayernsmart.de",
+    "mobilePhone": "+49 152 8461328",
+    "officePhone": "+49 351 966 81554",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Klaus",
+    "lastName": "Maier",
+    "company": "Logistik e.K.",
+    "email": "klaus.maier@logistik.net",
+    "mobilePhone": "+49 1525 0306632",
+    "officePhone": "+49 911 116 94881",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Lars",
+    "lastName": "Schuster",
+    "company": "Düsseldorf Digital OHG",
+    "email": "lars.schuster@dsseldorfdigita.com",
+    "mobilePhone": "+49 1523 578843",
+    "officePhone": "+49 421 340 97544",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Joachim",
+    "lastName": "Schmitz",
+    "company": "Hamburg Next GmbH",
+    "email": "joachim.schmitz@hamburgnext.de",
+    "mobilePhone": "+49 1579 3994188",
+    "officePhone": "+49 231 430 20621",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Christian",
+    "lastName": "Seidel",
+    "company": "Produktion UG",
+    "email": "christian.seidel@produktion.eu",
+    "mobilePhone": "+49 1575 9163320",
+    "officePhone": "+49 421 914 06439",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Tobias",
+    "lastName": "Ludwig",
+    "company": "Immobilien UG",
+    "email": "tobias.ludwig@immobilien.com",
+    "mobilePhone": "+49 1574 3163452",
+    "officePhone": "+49 221 497 16080",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Volker",
+    "lastName": "Schwarz",
+    "company": "Enterprise KG",
+    "email": "volker.schwarz@enterprise.net",
+    "mobilePhone": "+49 162 5540917",
+    "officePhone": "+49 351 354 58958",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Dirk",
+    "lastName": "Seidel",
+    "company": "Dresden Communications OHG",
+    "email": "dirk.seidel@dresdencommunic.org",
+    "mobilePhone": "+49 1514 7318860",
+    "officePhone": "+49 7141 750 1506",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Klaus",
+    "lastName": "Krause",
+    "company": "Finanz e.K.",
+    "email": "klaus.krause@finanz.net",
+    "mobilePhone": "+49 1575 8758023",
+    "officePhone": "+49 511 280 76416",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Regina",
+    "lastName": "Schulz",
+    "company": "Next KG",
+    "email": "regina.schulz@next.org",
+    "mobilePhone": "+49 1526 547885",
+    "officePhone": "+49 331 676 22081",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Stefan",
+    "lastName": "Meier",
+    "company": "Innovation e.K.",
+    "email": "stefan.meier@innovation.net",
+    "mobilePhone": "+49 176 77483316",
+    "officePhone": "+49 203 072 40903",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Birgit",
+    "lastName": "Herrmann",
+    "company": "Analytics AG",
+    "email": "birgit.herrmann@analytics.net",
+    "mobilePhone": "+49 1521 6412631",
+    "officePhone": "+49 211 298 76069",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Daniela",
+    "lastName": "Kaiser",
+    "company": "Communications AG",
+    "email": "daniela.kaiser@communications.com",
+    "mobilePhone": "+49 157 49908522",
+    "officePhone": "+49 40 637 987491",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Barbara",
+    "lastName": "Keller",
+    "company": "Vertrieb OHG",
+    "email": "barbara.keller@vertrieb.de",
+    "mobilePhone": "+49 1523 194680",
+    "officePhone": "+49 711 368 28561",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Thorsten",
+    "lastName": "Vogt",
+    "company": "Leipzig Communications OHG",
+    "email": "thorsten.vogt@leipzigcommunic.net",
+    "mobilePhone": "+49 152 3972496",
+    "officePhone": "+49 6151 486 2720",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Erik",
+    "lastName": "Hofmann",
+    "company": "Services UG",
+    "email": "erik.hofmann@services.com",
+    "mobilePhone": "+49 159 8680306",
+    "officePhone": "+49 6151 333 5454",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Jessica",
+    "lastName": "Ernst",
+    "company": "Consulting UG",
+    "email": "jessica.ernst@consulting.de",
+    "mobilePhone": "+49 1514 931565",
+    "officePhone": "+49 30 754 795005",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Heinrich",
+    "lastName": "Lange",
+    "company": "Quality AG",
+    "email": "heinrich.lange@quality.com",
+    "mobilePhone": "+49 1522 7898807",
+    "officePhone": "+49 228 872 64300",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Regina",
+    "lastName": "Müller",
+    "company": "Technologie AG",
+    "email": "regina.mueller@technologie.de",
+    "mobilePhone": "+49 162 3168957",
+    "officePhone": "+49 69 129 301942",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Nicole",
+    "lastName": "Weber",
+    "company": "Stuttgart Business GmbH & Co. KG",
+    "email": "nicole.weber@stuttgartbusine.net",
+    "mobilePhone": "+49 151 87190805",
+    "officePhone": "+49 711 453 42446",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Dirk",
+    "lastName": "Thomas",
+    "company": "Innovation GmbH & Co. KG",
+    "email": "dirk.thomas@innovation.org",
+    "mobilePhone": "+49 160 34085564",
+    "officePhone": "+49 30 665 444131",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Michael",
+    "lastName": "Keller",
+    "company": "Services KG",
+    "email": "michael.keller@services.net",
+    "mobilePhone": "+49 1514 129446",
+    "officePhone": "+49 721 500 84601",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Georg",
+    "lastName": "Jung",
+    "company": "Hannover Services e.K.",
+    "email": "georg.jung@hannoverservice.com",
+    "mobilePhone": "+49 1525 516396",
+    "officePhone": "+49 561 041 32471",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Matthias",
+    "lastName": "Jung",
+    "company": "Quality KG",
+    "email": "matthias.jung@quality.com",
+    "mobilePhone": "+49 171 09565195",
+    "officePhone": "+49 341 910 26806",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Jens",
+    "lastName": "Schröder",
+    "company": "Pro GmbH & Co. KG",
+    "email": "jens.schroeder@pro.org",
+    "mobilePhone": "+49 160 51729771",
+    "officePhone": "+49 621 174 14759",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Ursula",
+    "lastName": "Fischer",
+    "company": "Next e.K.",
+    "email": "ursula.fischer@next.net",
+    "mobilePhone": "+49 1522 367663",
+    "officePhone": "+49 211 946 47076",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Elena",
+    "lastName": "Peters",
+    "company": "Bremen Growth GmbH",
+    "email": "elena.peters@bremengrowth.com",
+    "mobilePhone": "+49 1523 6874013",
+    "officePhone": "+49 421 379 79717",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Maria",
+    "lastName": "Engel",
+    "company": "Düsseldorf Innovation UG",
+    "email": "maria.engel@dsseldorfinnova.de",
+    "mobilePhone": "+49 173 60754119",
+    "officePhone": "+49 221 331 79649",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Antje",
+    "lastName": "Herrmann",
+    "company": "Nord Business e.K.",
+    "email": "antje.herrmann@nordbusiness.eu",
+    "mobilePhone": "+49 1570 919805",
+    "officePhone": "+49 7141 271 8158",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Barbara",
+    "lastName": "Huber",
+    "company": "IT GmbH & Co. KG",
+    "email": "barbara.huber@it.net",
+    "mobilePhone": "+49 1520 167452",
+    "officePhone": "+49 221 324 85583",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Dirk",
+    "lastName": "Hoffmann",
+    "company": "Marketing AG",
+    "email": "dirk.hoffmann@marketing.eu",
+    "mobilePhone": "+49 1520 592230",
+    "officePhone": "+49 911 052 60807",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Werner",
+    "lastName": "Lange",
+    "company": "Bayern Partners KG",
+    "email": "werner.lange@bayernpartners.net",
+    "mobilePhone": "+49 171 05541810",
+    "officePhone": "+49 8142 868 8217",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Jürgen",
+    "lastName": "Hofmann",
+    "company": "Media AG",
+    "email": "juergen.hofmann@media.net",
+    "mobilePhone": "+49 175 8664461",
+    "officePhone": "+49 9131 428 6937",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Lukas",
+    "lastName": "Fuchs",
+    "company": "Digital GmbH",
+    "email": "lukas.fuchs@digital.eu",
+    "mobilePhone": "+49 152 03923506",
+    "officePhone": "+49 203 649 81091",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Bernd",
+    "lastName": "Lehmann",
+    "company": "Dresden Beratung KG",
+    "email": "bernd.lehmann@dresdenberatung.eu",
+    "mobilePhone": "+49 163 0410466",
+    "officePhone": "+49 395 176 12740",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Alexander",
+    "lastName": "Braun",
+    "company": "Berlin Beratung OHG",
+    "email": "alexander.braun@berlinberatung.eu",
+    "mobilePhone": "+49 175 4683709",
+    "officePhone": "+49 351 914 99919",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Georg",
+    "lastName": "Krüger",
+    "company": "Beratung GmbH",
+    "email": "georg.krueger@beratung.de",
+    "mobilePhone": "+49 1526 301383",
+    "officePhone": "+49 211 322 62335",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Martina",
+    "lastName": "Ludwig",
+    "company": "Web KG",
+    "email": "martina.ludwig@web.com",
+    "mobilePhone": "+49 162 8496652",
+    "officePhone": "+49 621 149 38322",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Martin",
+    "lastName": "Richter",
+    "company": "Süd Produktion GmbH",
+    "email": "martin.richter@sdproduktion.org",
+    "mobilePhone": "+49 1511 1512368",
+    "officePhone": "+49 395 926 62181",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Heinrich",
+    "lastName": "Berger",
+    "company": "Next UG",
+    "email": "heinrich.berger@next.com",
+    "mobilePhone": "+49 162 5422152",
+    "officePhone": "+49 228 495 92374",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Jan",
+    "lastName": "Martin",
+    "company": "Rhein Web GmbH & Co. KG",
+    "email": "jan.martin@rheinweb.org",
+    "mobilePhone": "+49 157 8029174",
+    "officePhone": "+49 351 805 28307",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Ingrid",
+    "lastName": "Neumann",
+    "company": "Enterprise e.K.",
+    "email": "ingrid.neumann@enterprise.de",
+    "mobilePhone": "+49 176 2852474",
+    "officePhone": "+49 711 713 37684",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Dirk",
+    "lastName": "Wolf",
+    "company": "Enterprise UG",
+    "email": "dirk.wolf@enterprise.de",
+    "mobilePhone": "+49 171 15687049",
+    "officePhone": "+49 234 166 22142",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Anna",
+    "lastName": "Schuster",
+    "company": "Web e.K.",
+    "email": "anna.schuster@web.net",
+    "mobilePhone": "+49 1525 8437209",
+    "officePhone": "+49 371 318 28712",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Rainer",
+    "lastName": "Vogt",
+    "company": "Cloud OHG",
+    "email": "rainer.vogt@cloud.com",
+    "mobilePhone": "+49 1579 4530321",
+    "officePhone": "+49 40 014 173541",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Anna",
+    "lastName": "Neumann",
+    "company": "Rhein Design GmbH",
+    "email": "anna.neumann@rheindesign.eu",
+    "mobilePhone": "+49 173 8056085",
+    "officePhone": "+49 721 355 25856",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Friedrich",
+    "lastName": "Schmitt",
+    "company": "Technologie e.K.",
+    "email": "friedrich.schmitt@technologie.eu",
+    "mobilePhone": "+49 1525 055387",
+    "officePhone": "+49 234 192 94020",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Jana",
+    "lastName": "Wagner",
+    "company": "Nürnberg Prime e.K.",
+    "email": "jana.wagner@nrnbergprime.eu",
+    "mobilePhone": "+49 1578 2852014",
+    "officePhone": "+49 7141 532 6639",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Anna",
+    "lastName": "Becker",
+    "company": "Vertrieb GmbH",
+    "email": "anna.becker@vertrieb.de",
+    "mobilePhone": "+49 1579 615394",
+    "officePhone": "+49 228 711 50446",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Tim",
+    "lastName": "Berger",
+    "company": "Digital KG",
+    "email": "tim.berger@digital.net",
+    "mobilePhone": "+49 170 2611836",
+    "officePhone": "+49 351 646 42511",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Matthias",
+    "lastName": "Graf",
+    "company": "Digital UG",
+    "email": "matthias.graf@digital.org",
+    "mobilePhone": "+49 162 3937906",
+    "officePhone": "+49 231 159 47908",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "David",
+    "lastName": "Hesse",
+    "company": "Finanz e.K.",
+    "email": "david.hesse@finanz.de",
+    "mobilePhone": "+49 1516 484886",
+    "officePhone": "+49 234 440 09111",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Daniel",
+    "lastName": "Fuchs",
+    "company": "Logistik e.K.",
+    "email": "daniel.fuchs@logistik.com",
+    "mobilePhone": "+49 174 53912777",
+    "officePhone": "+49 391 777 00508",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Joachim",
+    "lastName": "Berger",
+    "company": "Analytics AG",
+    "email": "joachim.berger@analytics.com",
+    "mobilePhone": "+49 171 04534701",
+    "officePhone": "+49 711 591 28930",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Uwe",
+    "lastName": "Mayer",
+    "company": "Frankfurt Future KG",
+    "email": "uwe.mayer@frankfurtfuture.org",
+    "mobilePhone": "+49 1512 677592",
+    "officePhone": "+49 234 725 36839",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Regina",
+    "lastName": "Schulze",
+    "company": "Handel UG",
+    "email": "regina.schulze@handel.de",
+    "mobilePhone": "+49 1521 3713972",
+    "officePhone": "+49 203 556 41713",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Laura",
+    "lastName": "Engel",
+    "company": "Innovation UG",
+    "email": "laura.engel@innovation.com",
+    "mobilePhone": "+49 176 28417719",
+    "officePhone": "+49 234 497 96865",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Tim",
+    "lastName": "Keller",
+    "company": "Digital GmbH & Co. KG",
+    "email": "tim.keller@digital.com",
+    "mobilePhone": "+49 163 26551817",
+    "officePhone": "+49 221 344 84096",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Birgit",
+    "lastName": "Berger",
+    "company": "Solutions UG",
+    "email": "birgit.berger@solutions.eu",
+    "mobilePhone": "+49 175 7057810",
+    "officePhone": "+49 221 220 61471",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Helga",
+    "lastName": "Franke",
+    "company": "Smart OHG",
+    "email": "helga.franke@smart.com",
+    "mobilePhone": "+49 1514 2884165",
+    "officePhone": "+49 231 865 01102",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Petra",
+    "lastName": "Krause",
+    "company": "Media e.K.",
+    "email": "petra.krause@media.net",
+    "mobilePhone": "+49 151 6412181",
+    "officePhone": "+49 351 907 36506",
+    "platform": "ig",
+    "status": "Unsuitable"
+  },
+  {
+    "firstName": "Jessica",
+    "lastName": "Fischer",
+    "company": "Ost IT KG",
+    "email": "jessica.fischer@ostit.eu",
+    "mobilePhone": "+49 1521 302869",
+    "officePhone": "+49 561 576 85834",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Benjamin",
+    "lastName": "Haas",
+    "company": "West Cloud UG",
+    "email": "benjamin.haas@westcloud.de",
+    "mobilePhone": "+49 1522 9591292",
+    "officePhone": "+49 371 463 71268",
+    "platform": "ig",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Uwe",
+    "lastName": "Brandt",
+    "company": "IT UG",
+    "email": "uwe.brandt@it.eu",
+    "mobilePhone": "+49 1570 5191734",
+    "officePhone": "+49 621 205 03519",
+    "platform": "fb",
+    "status": "Scheduled"
+  },
+  {
+    "firstName": "Karin",
+    "lastName": "Vogt",
+    "company": "Group UG",
+    "email": "karin.vogt@group.org",
+    "mobilePhone": "+49 170 83153421",
+    "officePhone": "+49 371 477 03569",
+    "platform": "ig",
+    "status": "Not Reached"
+  },
+  {
+    "firstName": "Robert",
+    "lastName": "Bauer",
+    "company": "Solutions e.K.",
+    "email": "robert.bauer@solutions.com",
+    "mobilePhone": "+49 170 60075686",
+    "officePhone": "+49 234 299 37273",
+    "platform": "fb",
+    "status": "Tracked"
+  },
+  {
+    "firstName": "Joachim",
+    "lastName": "Sommer",
+    "company": "Logistik AG",
+    "email": "joachim.sommer@logistik.de",
+    "mobilePhone": "+49 175 0964897",
+    "officePhone": "+49 911 849 74605",
+    "platform": "ig",
+    "status": "Unsuitable"
+  }
+]
